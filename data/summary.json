@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:37:43.950Z",
+  "generatedAt": "2026-12-26T14:06:20.170Z",
   "total": 1500,
   "byEcosystem": {
     "npm": 1000,
@@ -10,12 +10,12 @@
     "pypi": 142
   },
   "staleFlagged": {
-    "npm": 294,
+    "npm": 291,
     "pypi": 45
   },
   "deprecatedFlagged": {
     "npm": 8
   },
   "notFound": 0,
-  "elapsedMs": 739004
+  "elapsedMs": 765063
 }
