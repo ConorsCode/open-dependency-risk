@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-26T14:06:20.170Z",
+  "generatedAt": "2026-12-27T14:19:47.972Z",
   "total": 1500,
   "byEcosystem": {
     "npm": 1000,
     "pypi": 500
   },
   "withKnownVulnerabilities": {
-    "npm": 167,
+    "npm": 168,
     "pypi": 142
   },
   "staleFlagged": {
-    "npm": 291,
+    "npm": 293,
     "pypi": 45
   },
   "deprecatedFlagged": {
     "npm": 8
   },
   "notFound": 0,
-  "elapsedMs": 765063
+  "elapsedMs": 766677
 }
